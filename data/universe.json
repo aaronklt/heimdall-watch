@@ -1,5 +1,5 @@
 {
- "built_at": 1798667205.382383,
+ "built_at": 1798739512.4941044,
  "changes": [],
  "coins": [
   {
@@ -125,7 +125,7 @@
    "id": "litecoin",
    "symbol": "LTC",
    "name": "Litecoin",
-   "rank": 26,
+   "rank": 25,
    "missing_days": 0
   },
   {
@@ -157,16 +157,16 @@
    "missing_days": 0
   },
   {
-   "id": "hedera-hashgraph",
-   "symbol": "HBAR",
-   "name": "Hedera",
+   "id": "okb",
+   "symbol": "OKB",
+   "name": "OKB",
    "rank": 39,
    "missing_days": 0
   },
   {
-   "id": "okb",
-   "symbol": "OKB",
-   "name": "OKB",
+   "id": "hedera-hashgraph",
+   "symbol": "HBAR",
+   "name": "Hedera",
    "rank": 40,
    "missing_days": 0
   },
@@ -192,9 +192,9 @@
    "missing_days": 0
   },
   {
-   "id": "ethena",
-   "symbol": "ENA",
-   "name": "Ethena",
+   "id": "quant-network",
+   "symbol": "QNT",
+   "name": "Quant",
    "rank": 45,
    "missing_days": 0
   },
@@ -206,9 +206,9 @@
    "missing_days": 0
   },
   {
-   "id": "quant-network",
-   "symbol": "QNT",
-   "name": "Quant",
+   "id": "ethena",
+   "symbol": "ENA",
+   "name": "Ethena",
    "rank": 47,
    "missing_days": 0
   },
@@ -227,44 +227,44 @@
    "missing_days": 0
   },
   {
-   "id": "just",
-   "symbol": "JST",
-   "name": "JUST",
-   "rank": 55,
-   "missing_days": 0
-  },
-  {
-   "id": "rain",
-   "symbol": "RAIN",
-   "name": "Rain",
-   "rank": 57,
-   "missing_days": 0
-  },
-  {
    "id": "pump-fun",
    "symbol": "PUMP",
    "name": "Pump.fun",
-   "rank": 58,
-   "missing_days": 0
-  },
-  {
-   "id": "pieverse",
-   "symbol": "PIEVERSE",
-   "name": "Pieverse",
-   "rank": 59,
+   "rank": 55,
    "missing_days": 0
   },
   {
    "id": "htx-dao",
    "symbol": "HTX",
    "name": "HTX DAO",
+   "rank": 57,
+   "missing_days": 0
+  },
+  {
+   "id": "just",
+   "symbol": "JST",
+   "name": "JUST",
+   "rank": 58,
+   "missing_days": 0
+  },
+  {
+   "id": "rain",
+   "symbol": "RAIN",
+   "name": "Rain",
+   "rank": 59,
+   "missing_days": 0
+  },
+  {
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
    "rank": 60,
    "missing_days": 0
   },
   {
-   "id": "memecore",
-   "symbol": "M",
-   "name": "MemeCore",
+   "id": "morpho",
+   "symbol": "MORPHO",
+   "name": "Morpho",
    "rank": 61,
    "missing_days": 0
   },
@@ -276,9 +276,9 @@
    "missing_days": 0
   },
   {
-   "id": "morpho",
-   "symbol": "MORPHO",
-   "name": "Morpho",
+   "id": "aster-2",
+   "symbol": "ASTER",
+   "name": "Aster",
    "rank": 63,
    "missing_days": 0
   },
@@ -290,9 +290,9 @@
    "missing_days": 0
   },
   {
-   "id": "aster-2",
-   "symbol": "ASTER",
-   "name": "Aster",
+   "id": "polkadot",
+   "symbol": "DOT",
+   "name": "Polkadot",
    "rank": 65,
    "missing_days": 0
   },
@@ -304,16 +304,16 @@
    "missing_days": 0
   },
   {
-   "id": "polkadot",
-   "symbol": "DOT",
-   "name": "Polkadot",
+   "id": "bitget-token",
+   "symbol": "BGB",
+   "name": "Bitget Token",
    "rank": 67,
    "missing_days": 0
   },
   {
-   "id": "bitget-token",
-   "symbol": "BGB",
-   "name": "Bitget Token",
+   "id": "memecore",
+   "symbol": "M",
+   "name": "MemeCore",
    "rank": 68,
    "missing_days": 0
   },
@@ -335,14 +335,14 @@
    "id": "gatechain-token",
    "symbol": "GT",
    "name": "Gate",
-   "rank": 73,
+   "rank": 72,
    "missing_days": 0
   },
   {
-   "id": "ondo-finance",
-   "symbol": "ONDO",
-   "name": "Ondo",
-   "rank": 74,
+   "id": "arbitrum",
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "rank": 76,
    "missing_days": 0
   },
   {
@@ -353,86 +353,86 @@
    "missing_days": 0
   },
   {
-   "id": "arbitrum",
-   "symbol": "ARB",
-   "name": "Arbitrum",
-   "rank": 78,
+   "id": "ondo-finance",
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "rank": 80,
    "missing_days": 0
   },
   {
    "id": "jupiter-exchange-solana",
    "symbol": "JUP",
    "name": "Jupiter",
-   "rank": 80,
-   "missing_days": 0
-  },
-  {
-   "id": "magma-finance",
-   "symbol": "MAGMA",
-   "name": "Magma Finance",
    "rank": 81,
-   "missing_days": 0
-  },
-  {
-   "id": "lighter",
-   "symbol": "LIT",
-   "name": "Lighter",
-   "rank": 83,
-   "missing_days": 0
-  },
-  {
-   "id": "polygon-ecosystem-token",
-   "symbol": "POL",
-   "name": "POL (ex-MATIC)",
-   "rank": 84,
-   "missing_days": 0
-  },
-  {
-   "id": "bianrensheng",
-   "symbol": "币安人生",
-   "name": "币安人生 (BinanceLife)",
-   "rank": 85,
-   "missing_days": 0
-  },
-  {
-   "id": "pearl-2",
-   "symbol": "PEARL",
-   "name": "Pearl",
-   "rank": 86,
-   "missing_days": 0
-  },
-  {
-   "id": "kaspa",
-   "symbol": "KAS",
-   "name": "Kaspa",
-   "rank": 87,
-   "missing_days": 0
-  },
-  {
-   "id": "mantle",
-   "symbol": "MNT",
-   "name": "Mantle",
-   "rank": 88,
    "missing_days": 0
   },
   {
    "id": "starknet",
    "symbol": "STRK",
    "name": "Starknet",
-   "rank": 89,
+   "rank": 82,
+   "missing_days": 0
+  },
+  {
+   "id": "kaspa",
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "rank": 83,
+   "missing_days": 0
+  },
+  {
+   "id": "pearl-2",
+   "symbol": "PEARL",
+   "name": "Pearl",
+   "rank": 84,
+   "missing_days": 0
+  },
+  {
+   "id": "lighter",
+   "symbol": "LIT",
+   "name": "Lighter",
+   "rank": 85,
+   "missing_days": 0
+  },
+  {
+   "id": "mantle",
+   "symbol": "MNT",
+   "name": "Mantle",
+   "rank": 86,
+   "missing_days": 0
+  },
+  {
+   "id": "polygon-ecosystem-token",
+   "symbol": "POL",
+   "name": "POL (ex-MATIC)",
+   "rank": 87,
+   "missing_days": 0
+  },
+  {
+   "id": "bianrensheng",
+   "symbol": "币安人生",
+   "name": "币安人生 (BinanceLife)",
+   "rank": 88,
    "missing_days": 0
   },
   {
    "id": "render-token",
    "symbol": "RENDER",
    "name": "Render",
-   "rank": 90,
+   "rank": 89,
    "missing_days": 0
   },
   {
    "id": "beldex",
    "symbol": "BDX",
    "name": "Beldex",
+   "rank": 92,
+   "missing_days": 0
+  },
+  {
+   "id": "cosmos",
+   "symbol": "ATOM",
+   "name": "Cosmos Hub",
    "rank": 93,
    "missing_days": 0
   },
@@ -458,9 +458,9 @@
    "missing_days": 0
   },
   {
-   "id": "cosmos",
-   "symbol": "ATOM",
-   "name": "Cosmos Hub",
+   "id": "magma-finance",
+   "symbol": "MAGMA",
+   "name": "Magma Finance",
    "rank": 97,
    "missing_days": 0
   },
@@ -500,52 +500,45 @@
    "missing_days": 0
   },
   {
+   "id": "derive",
+   "symbol": "DRV",
+   "name": "Derive",
+   "rank": 107,
+   "missing_days": 0
+  },
+  {
    "id": "raydium",
    "symbol": "RAY",
    "name": "Raydium",
-   "rank": 107,
+   "rank": 108,
    "missing_days": 0
   },
   {
    "id": "vechain",
    "symbol": "VET",
    "name": "VeChain",
-   "rank": 108,
+   "rank": 110,
    "missing_days": 0
   },
   {
    "id": "ether-fi",
    "symbol": "ETHFI",
    "name": "Ether.fi",
-   "rank": 109,
-   "missing_days": 0
-  },
-  {
-   "id": "flare-networks",
-   "symbol": "FLR",
-   "name": "Flare",
    "rank": 111,
-   "missing_days": 0
-  },
-  {
-   "id": "derive",
-   "symbol": "DRV",
-   "name": "Derive",
-   "rank": 112,
-   "missing_days": 0
-  },
-  {
-   "id": "ape-and-pepe",
-   "symbol": "APEPE",
-   "name": "Ape and Pepe",
-   "rank": 113,
    "missing_days": 0
   },
   {
    "id": "aero",
    "symbol": "AERO",
    "name": "Aero",
-   "rank": 114,
+   "rank": 112,
+   "missing_days": 0
+  },
+  {
+   "id": "flare-networks",
+   "symbol": "FLR",
+   "name": "Flare",
+   "rank": 113,
    "missing_days": 0
   },
   {
@@ -559,6 +552,13 @@
    "id": "adi-token",
    "symbol": "ADI",
    "name": "ADI",
+   "rank": 116,
+   "missing_days": 0
+  },
+  {
+   "id": "ape-and-pepe",
+   "symbol": "APEPE",
+   "name": "Ape and Pepe",
    "rank": 117,
    "missing_days": 0
   },
@@ -573,14 +573,14 @@
    "id": "official-trump",
    "symbol": "TRUMP",
    "name": "Official Trump",
-   "rank": 121,
+   "rank": 124,
    "missing_days": 0
   },
   {
-   "id": "bitway",
-   "symbol": "BTW",
-   "name": "Bitway",
-   "rank": 125,
+   "id": "grass",
+   "symbol": "GRASS",
+   "name": "Grass",
+   "rank": 127,
    "missing_days": 0
   },
   {
@@ -591,108 +591,108 @@
    "missing_days": 0
   },
   {
-   "id": "monad",
-   "symbol": "MON",
-   "name": "Monad",
-   "rank": 130,
-   "missing_days": 0
-  },
-  {
    "id": "spx6900",
    "symbol": "SPX",
    "name": "SPX6900",
-   "rank": 131,
+   "rank": 129,
    "missing_days": 0
   },
   {
-   "id": "grass",
-   "symbol": "GRASS",
-   "name": "Grass",
-   "rank": 133,
+   "id": "monad",
+   "symbol": "MON",
+   "name": "Monad",
+   "rank": 132,
    "missing_days": 0
   },
   {
    "id": "btse-token",
    "symbol": "BTSE",
    "name": "BTSE Token",
-   "rank": 135,
+   "rank": 134,
    "missing_days": 0
   },
   {
    "id": "stable-2",
    "symbol": "STABLE",
    "name": "​​Stable",
-   "rank": 137,
-   "missing_days": 0
-  },
-  {
-   "id": "curve-dao-token",
-   "symbol": "CRV",
-   "name": "Curve DAO",
-   "rank": 139,
+   "rank": 136,
    "missing_days": 0
   },
   {
    "id": "tezos",
    "symbol": "XTZ",
    "name": "Tezos",
-   "rank": 140,
-   "missing_days": 0
-  },
-  {
-   "id": "sentient",
-   "symbol": "SENT",
-   "name": "Sentient",
-   "rank": 141,
+   "rank": 138,
    "missing_days": 0
   },
   {
    "id": "pudgy-penguins",
    "symbol": "PENGU",
    "name": "Pudgy Penguins",
-   "rank": 142,
+   "rank": 140,
    "missing_days": 0
   },
   {
-   "id": "virtual-protocol",
-   "symbol": "VIRTUAL",
-   "name": "Virtuals Protocol",
-   "rank": 144,
+   "id": "bitway",
+   "symbol": "BTW",
+   "name": "Bitway",
+   "rank": 141,
+   "missing_days": 0
+  },
+  {
+   "id": "curve-dao-token",
+   "symbol": "CRV",
+   "name": "Curve DAO",
+   "rank": 142,
    "missing_days": 0
   },
   {
    "id": "olympus",
    "symbol": "OHM",
    "name": "Olympus",
-   "rank": 145,
+   "rank": 143,
    "missing_days": 0
   },
   {
    "id": "sei-network",
    "symbol": "SEI",
    "name": "Sei",
+   "rank": 144,
+   "missing_days": 0
+  },
+  {
+   "id": "sentient",
+   "symbol": "SENT",
+   "name": "Sentient",
    "rank": 146,
+   "missing_days": 0
+  },
+  {
+   "id": "virtual-protocol",
+   "symbol": "VIRTUAL",
+   "name": "Virtuals Protocol",
+   "rank": 147,
    "missing_days": 0
   },
   {
    "id": "terra-luna",
    "symbol": "LUNC",
    "name": "Terra Luna Classic",
-   "rank": 147,
+   "rank": 149,
    "missing_days": 0
   },
   {
    "id": "beam-2",
    "symbol": "BEAM",
    "name": "Beam",
-   "rank": 148,
+   "rank": 150,
    "missing_days": 0
   },
   {
    "id": "gnosis",
    "symbol": "GNO",
    "name": "Gnosis",
-   "rank": 155,
+   "rank": 151,
    "missing_days": 0
   },
   {
